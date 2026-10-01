@@ -1,6 +1,12 @@
 # Concept
-### Short Concept Overview
-The concept for my game is an idle style incremental game with the main goal of rolling 6 on a dice 10 times in a row. The player will start out with a dice weighted against them, they will have to roll 6's to earn money, buy new dice and upgrades to improve their earnings and their odds. 
+**Game Title:** To be decided
+
+**Concept Summary:** for my game is an idle style incremental game with the main goal of rolling 6 on a dice 10 times in a row. The player will start out with a dice weighted against them, they will have to roll 6's to earn money, buy new dice and upgrades to improve their earnings and their odds. 
+
+**Genre:** Incremental, Idle
+
+**Vision & Design Pillars:** 
+
 
 # Core Gameplay Loop
 * **Action** - The player rolls the die.
@@ -24,3 +30,5 @@ The game will be perfect for short play sessions which markets to almost everyon
 * UI will be smartly placed to allow players to play with only one hand
 * Haptic feedback will be used on dice rolls (turned off in settings)
 * Will ensure the game handles being shut or interrupted suddenly
+
+# Visual Direction 

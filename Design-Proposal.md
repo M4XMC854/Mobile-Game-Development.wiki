@@ -5,7 +5,7 @@
 
 **Genre:** Incremental, Idle
 
-**Vision & Design Pillars:** 
+**Vision & Design Pillars:**
 
 
 # Core Gameplay Loop
@@ -15,13 +15,13 @@
 * **Escalation** - If the player gets to 10 rolls in a row they will then be reset and met with a new challenge with some permanent upgrades.
 
 # Intended Audience
-My game is aimed at a casual mobile audience aged around 16 - 35, who enjoy idle, incremental progression based games.
+My game is aimed at a casual mobile audience aged around 16 - 35, who enjoy idle, incremental and progression based games.
 
-The game is designed to appeal to people who enjoy games with a simple gameplay loop that slowly develops into complex progression systems. The core gameplay loop is immediately understandable, while upgrades, automation and permanent progression provides depth for players who enjoy that.
+The game is designed to appeal to people who enjoy games with a simple gameplay loop that gradually develops into complex progression systems. The core gameplay loop is immediately understandable, while upgrades, automation and permanent progression provides depth for players who enjoy that.
 
-Naturally the dice and luck based nature of the game brings in another audience. The goal seems simple to the player and seems extremely reachable which encourages them to continue trying even when getting failed attempts over and over again.
+Naturally the dice and luck based nature of the game brings in another audience of people. The goal seems simple to the player and seems extremely reachable which encourages them to continue trying even with failed attempts over and over again.
 
-The game will be perfect for short play sessions which markets to almost everyone as there is no commitment to the game at all, players could open the app do an attempt, buy an upgrade and close the game all whilst standing on the train station platform or walking or waiting at the doctors. This lack of time constraint may entice players to have something to fill short bursts of time throughout their day.
+The game will be perfect for short play sessions which markets to almost everyone as there is no time commitment to the game at all, players could open the app do an attempt, buy an upgrade and close the game all whilst standing on the train or walking or waiting at the doctors. This lack of time constraint may attract players who have less time on their hands to game.
 
 
 # Mobile Controls and Features

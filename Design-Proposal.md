@@ -1,7 +1,7 @@
 # Concept
 **Game Title:** To be decided
 
-**Concept Summary:** My game is an idle style incremental game with the main goal of rolling 6 on a die 10 times in a row. The player will start with a die that has lower probability of rolling a 6, rolling a 6 will reward the player with currency they can spend on improved dice and upgrades that increase earnings, probability, roll speed and more. Once the player rolls 10 consecutive 6's their progress will reset and a new challenge is introduced as well as permanent rewards to speed up the early progression.
+**Concept Summary:** My game is an idle style incremental game with the main goal of rolling 6 on a die 10 times in a row. The player will start with a die that has lower probability of rolling a 6, rolling a 6 will reward the player with resources they can spend on improved dice and upgrades that increase earnings, probability, roll speed and more. Once the player rolls 10 consecutive 6's their progress will reset and a new challenge is introduced as well as permanent rewards to speed up the early progression.
 
 **Genre:** Incremental, Idle
 
@@ -14,7 +14,7 @@
 # Core Gameplay Loop
 * **Action** - The player rolls the die.
 * **Reward/Feedback** - The game will reward the player for landing a 6 with resources, each roll will give haptic feedback to the player.
-* **Upgrade** - The player will purchase upgrades with recourses collected from rolling a 6 to allow them to keep progressing and earn more recourses.
+* **Upgrade** - The player will purchase upgrades with resources collected from rolling a 6 to allow them to keep progressing and earn more resources.
 * **Escalation** - If the player completes the challenge set they will then be reset and met with a new challenge and permanent upgrades to choose from.
 
 # Intended Audience

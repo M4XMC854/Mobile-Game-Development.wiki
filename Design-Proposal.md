@@ -36,4 +36,9 @@ The game will be perfect for short-play sessions, which markets to people with l
 
 * **Will ensure the game appropriately handles being shut or interrupted suddenly** - This is required as mobile users constantly switch apps or receive phone calls or shut the phone off suddenly.
 
-# Visual Direction 
+# Wireframes 
+These are sketches of the rough outline of how I want the game and its UI laid out:
+
+<img width="291" height="518" alt="Game Wireframe" src="https://github.com/user-attachments/assets/d75bd2ed-a42a-46ba-a4e1-d2bb81957cff" />
+<img width="291" height="518" alt="Upgrades wireframe" src="https://github.com/user-attachments/assets/018a3fd6-2716-4e35-876d-fe76b85039bc" />
+<img width="291" height="518" alt="Settings wireframe" src="https://github.com/user-attachments/assets/06f6e76a-6b19-4363-a134-dd37c5c4b6e3" />

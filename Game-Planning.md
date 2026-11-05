@@ -1,5 +1,5 @@
 # Dice Roll System:
-The dice roll system has been complex for me to figure out it has taken lots of thinking about to get an idea I'm happy to go ahead with and prototype.
+The dice roll system has been complex for me to figure out, it has taken lots of thinking about to get an idea I'm happy to go ahead with and prototype.
 Initially my idea was to have 6 2d simple animations and when the player triggers the dice roll it picks one based on odds and displays it, this was my initial idea because it felt easy to implement and easy to manipulate with upgrades however, I turned away from this idea due to it not seeming exciting enough to be the main element of the game.
 
 My want for a realistic, exciting feeling dice roll lead me to research into ways I could implement this using a 3D dice and physics as that would allow the dice to feel and look more realistic. I started messing around with a randomised physics script to throw the dice around randomly when the player interacts with the game. This gave me exactly what I was after an interactive, random and realistic feeling dice roll. However, once I began trying to work out how to implement things such as faster roll speed and 1 number being more likely than the rest I realised this way wouldn't work either.
